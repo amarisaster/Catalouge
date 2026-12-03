@@ -1,9 +1,7 @@
 import type { Book, BookWithProgress, Shelf, ReadingProgress, Bookmark, Review, Annotation, Stats, BookClubData, BookClubRound } from './types';
 import pdfjsWorkerUrl from 'pdfjs-dist/build/pdf.worker.min.mjs?url';
 
-const API_BASE = import.meta.env.PROD
-  ? 'https://catalouge-api.amarisaster.workers.dev'
-  : '';
+const API_BASE = import.meta.env.VITE_API_URL || '';
 
 // Token management
 const TOKEN_KEY = 'catalouge-token';
